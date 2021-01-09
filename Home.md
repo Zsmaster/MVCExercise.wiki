@@ -4,6 +4,6 @@ Welcome to the MVCExercise wiki!
 
 [2. Create repository library](Create-repository)
 
-[3. Create model library](Create model library)
+[3. Create model library](Create-model-library)
 
 [4. Create user model](Create-user-model)
